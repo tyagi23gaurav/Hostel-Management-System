@@ -1,0 +1,207 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #263247;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #172554;
+  color: white;
+  padding: 28px 18px;
+  flex-shrink: 0;
+}
+
+.sidebar h2 {
+  margin-bottom: 45px;
+  font-size: 25px;
+}
+
+.sidebar h2 span {
+  color: #60a5fa;
+}
+
+.side-label {
+  font-size: 12px;
+  color: #a5b4fc;
+  margin-bottom: 15px;
+}
+
+.menu {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 7px 0;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  text-align: left;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.menu:hover,
+.menu.active {
+  background: #3153a5;
+}
+
+.logout {
+  margin-top: 70px;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+}
+
+.topbar p {
+  color: #788397;
+  margin-top: 7px;
+}
+
+.admin {
+  background: #e8efff;
+  padding: 12px 18px;
+  border-radius: 20px;
+}
+
+.welcome {
+  margin: 30px 0 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.card p {
+  color: #68758b;
+}
+
+.card h1 {
+  margin: 18px 0 10px;
+  color: #3153a5;
+  font-size: 27px;
+}
+
+.card span {
+  color: #8993a5;
+  font-size: 13px;
+}
+
+.content-box {
+  background: white;
+  margin-top: 28px;
+  padding: 25px;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  text-align: left;
+}
+
+th, td {
+  padding: 16px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+th {
+  color: #68758b;
+}
+
+.page-box p {
+  margin-top: 15px;
+  color: #68758b;
+}
+
+/* Student Form Styling */
+
+.student-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.student-form input {
+  padding: 14px;
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.student-form input:focus {
+  border-color: #3153a5;
+}
+
+.add-btn {
+  padding: 14px;
+  background: #3153a5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.add-btn:hover {
+  background: #172554;
+}
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    width: 150px;
+    padding: 15px 10px;
+  }
+
+  .main {
+    padding: 12px;
+  }
+
+  .cards,
+  .student-form {
+    grid-template-columns: 1fr;
+  }
+}
